@@ -41,7 +41,7 @@ pip install torch torchvision matplotlib pandas jupyter
 
 1.  Clone this repository:
     ```bash
-    git clone https://github.com/YOUR_USERNAME/Learn_pytorch.git
+    git clone https://github.com/Zang153/Learn_pytorch.git
     cd Learn_pytorch
     ```
 
