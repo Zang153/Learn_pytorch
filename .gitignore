@@ -1,0 +1,18 @@
+# Data
+data/
+*.gz
+*.ubyte
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Model Weights (Large files)
+*.pth
